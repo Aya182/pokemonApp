@@ -1,0 +1,1 @@
+Adicione ícones/splash necessários na pasta assets se desejar.
